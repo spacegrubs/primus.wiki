@@ -11,8 +11,11 @@ Technical specification outline for this project as it is being developed.
     - `Capital` 
 - `PascalCase()` for all methods
 
+## IDE
+To ensure parity across all machines, all of our engineers use either Visual Studio Community or Visual Studio Code. Both are free and available [here](https://visualstudio.microsoft.com/downloads/). Set up your IDE to launch directly from Unity by going to `Edit > Preferences > External Tools > External Script Editor`. Select `Browse` and choose your IDE's main application launcher from the source where it was installed. 
 
-## Signing comments
+### Signing comments
+It is sufficient to comment your code using just `//`. However, if you download the `Better Comments` extension, appending specific types of characters to your comments will allow them to stand out as additional comments to whoever may be looking at your contributions. Follow the link below the example code block to add this extension to your IDE; _VSCode & Visual Studio only_
 ````
 //? E: Here are my two cents in your code!
 { some code }
@@ -22,7 +25,8 @@ Technical specification outline for this project as it is being developed.
 
 //? M: The solution I came up with is...
 ````
-_E: I use a [vscode extension](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) ([VS2017 version](https://marketplace.visualstudio.com/items?itemName=OmarRwemi.BetterComments)) which will turn any comment that follows `//? ` into blue text._ 
+- [vscode extension](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) 
+- [VS2017 version](https://marketplace.visualstudio.com/items?itemName=OmarRwemi.BetterComments)
 
 ## Inheriting and polymorphism specifics 
 ### How to Make an Interactable object
@@ -66,7 +70,6 @@ To display the current selected dimension on the camera, the screen uses a simpl
 ## Other topics that need coverage
 - [x] How does the Time Camera work?
 - [x] Time Camera requisites
-- [ ] Should we all use 1 IDE? (E: I have a preference)
 - [ ] TDD best practices and formatting
 - [ ] Player.cs breakdown
 
