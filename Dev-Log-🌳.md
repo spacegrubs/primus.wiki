@@ -4,7 +4,7 @@ I was thinking about a few things we could include on the way to work this morni
 
 # 9/9/19
 ## The good
-- [ ] Multiplayer up and running! (amazing)
+- [ ] [Multiplayer up and running!](https://github.com/spacegrubs/primus/issues/6) (amazing)
 - [ ] Shoot something and make it GRROOOWW like grass (fantastic!)
 - [ ] Simple, customizable AI waypoint system & waypoint network.  
 
