@@ -1,5 +1,5 @@
 # 9/11/19
-[A little mp session after standup](https://vimeo.com/359440060/4516a5c7a3)
+[A little mp session after standup (link)](https://vimeo.com/359440060/4516a5c7a3)
 
 # 9/10/19
 @Eman here:
