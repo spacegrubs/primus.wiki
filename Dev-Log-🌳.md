@@ -1,3 +1,6 @@
+# 9/14/19
+Eman:godmode:: Last day of our first sprint! It would be great to do a little post-mortem or a review or whatever it's called. I managed to close out quite a few tickets today, including the Enhancement request I made to [shrink objects in the scene](https://vimeo.com/360013328/dc084cff67). Happy that I was able to pull that off. I started a PR to look into messing with camera views.
+
 # 9/11/19
 [A little mp session after standup (link)](https://vimeo.com/359440060/4516a5c7a3)
 
