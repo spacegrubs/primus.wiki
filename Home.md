@@ -34,7 +34,7 @@ Tickets are the main way of maintaining the clearest possible form of communicat
 Participate in as many tickets as possible! Jump into a teammates ticket and tell them what a great job they're doing! Add a helpful link that you came across that you think might help them. You can look for tickets with `Status: Complete` to close them as well as tickets with `Status: Needs Testing` or `Status: Available` and assign them to yourself! Our awesome GitHub bot will inform the discord of the changes and you'll be celebrated as a hero because being proactive is always a good thing. 
 
 
-## Labeling
+## Labeling🏷 
 [Labels](https://github.com/serelium/BonneMaman/labels) are broken down into three distinct categories: Type, Status, and Priority. 
 
 ### Type:
