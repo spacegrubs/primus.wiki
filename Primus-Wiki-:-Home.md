@@ -1,5 +1,5 @@
 # Welcome to the primus wiki!
-Please read on and be sure to put to practice any onboarding techniques listed below. 
+Please read on and be sure to put to practice any of the on-boarding techniques listed below. 
 
 - [ ] Make a ticket!
 - [ ] Pre-work labeling
