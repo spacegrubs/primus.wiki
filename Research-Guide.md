@@ -1,12 +1,12 @@
-## What is Research Club?
+## What is this?
 A way for us to share knowledge with the team and present information that we have learned in order to help each other improve, inspire our game, and grow as developers. 
 
 ## How does this work?
-1. Open up a ticket and make sure that the `Project` is `Research Club`. No milestones are required for research topics. (the milestone is your own)
+1. Open up a ticket and make sure that the `Project` is `Dailies`. No milestones are required for research topics. (the milestone is your own)
 2. Label the the ticket with `Type: Research`
-3. If the research is instructional, it helps (but isn't entirely necessary) to title the ticket with the topic covered in your research followed by ":: How To". Otherwise, you can either just title with ":: Research Club"  
+3. If the research is instructional, it helps to title the ticket with a description of the topic covered in your research followed by ":: How To". Otherwise, you can either just title with ":: Research"  
 4. Be sure to include any useful links by using the `[link text](http://url.com)` format somewhere in the ticket.
-5. Once created, the ticket will be under the `Yet to be discussed` column in the [Research Club Project Page](https://github.com/serelium/BonneMaman/projects/10). 
+5. Once created, the ticket will be under the `Yet to be discussed` column in the [Dailies Project Page](https://github.com/serelium/BonneMaman/projects/10). 
 6. Discuss! Bring this ticket up at standup. Or if it's a bigger research topic, such as a new workflow suggestion, reserve some extra time for a talk about your research. We love learning! Especially from each other 😃 
 7. Once you've shared the information with the group at a standup or in chat, close the ticket and it will go into the `Presented` column. From there either you or the PM can move it into its appropriate category column. See below for column details.
 
