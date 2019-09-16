@@ -20,9 +20,9 @@ Serialized photon views. Could we deserialize as needed and cache data -> send b
 # 9/9/19
 :godmode:
 **The good**
-- [ ] [Multiplayer up and running!](https://github.com/spacegrubs/primus/issues/6) (amazing)
-- [ ] Shoot something and make it GRROOOWW like grass (fantastic!)
-- [ ] Simple, customizable AI waypoint system & waypoint network.  
+- [x] [Multiplayer up and running!](https://github.com/spacegrubs/primus/issues/6) (amazing)
+- [x] Shoot something and make it GRROOOWW like grass (fantastic!)
+- [x] Simple, customizable AI waypoint system & waypoint network.  
 
 **The bad**
 - WTF happened with commits deleting files? I (eman) think it might have something to do with labels. Until this gets figured out though we should probably stay away from labels. :( 
