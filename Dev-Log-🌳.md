@@ -3,6 +3,8 @@
 
 - :godmode: I want to [make a sphere collider expand from the player's center](https://github.com/spacegrubs/primus/issues/18). When it hits an "enemy" they shrink. Then lead this into an AI behavior script that makes the enemy chase you, until they're shrunk. Then they run away!
 
+- :godmode: Changed `Research Club` project to [`Dailies`](https://github.com/spacegrubs/primus/projects) so that we can actually get around to discussing the topics that come up and are encouraged to make cards from ideas we might have.
+
 # 9/15/19
 :godmode: Photon view limit = 1000.
 Serialized photon views. Could we deserialize as needed and cache data -> send back view data during runtime?
