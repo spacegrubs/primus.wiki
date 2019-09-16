@@ -3,7 +3,7 @@ I opened [this ticket](https://github.com/spacegrubs/primus/issues/17) but essen
 
 # 9/15/19
 Photon view limit = 1000.
-Serialized photon views. Could we deserialize as needed and cache data -> send back view data during runtime.
+Serialized photon views. Could we deserialize as needed and cache data -> send back view data during runtime?
 
 # 9/14/19
 Eman:godmode:: Last day of our first sprint! It would be great to do a little post-mortem or a review or whatever it's called. I managed to close out quite a few tickets today, including the Enhancement request I made to [shrink objects in the scene](https://vimeo.com/360013328/dc084cff67). Happy that I was able to pull that off. I started a PR to look into messing with camera views.
