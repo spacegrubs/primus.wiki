@@ -4,24 +4,25 @@
 - :godmode: I want to [make a sphere collider expand from the player's center](https://github.com/spacegrubs/primus/issues/18). When it hits an "enemy" they shrink. Then lead this into an AI behavior script that makes the enemy chase you, until they're shrunk. Then they run away!
 
 # 9/15/19
-Photon view limit = 1000.
+:godmode: Photon view limit = 1000.
 Serialized photon views. Could we deserialize as needed and cache data -> send back view data during runtime?
 
 # 9/14/19
-Eman:godmode:: Last day of our first sprint! It would be great to do a little post-mortem or a review or whatever it's called. I managed to close out quite a few tickets today, including the Enhancement request I made to [shrink objects in the scene](https://vimeo.com/360013328/dc084cff67). Happy that I was able to pull that off. I started a PR to look into messing with camera views.
+:godmode: Last day of our first sprint! It would be great to do a little post-mortem or a review or whatever it's called. I managed to close out quite a few tickets today, including the Enhancement request I made to [shrink objects in the scene](https://vimeo.com/360013328/dc084cff67). Happy that I was able to pull that off. I started a PR to look into messing with camera views.
 
 # 9/11/19
-[A little mp session after standup (link)](https://vimeo.com/359440060/4516a5c7a3)
+:godmode: [A little mp session after standup (link)](https://vimeo.com/359440060/4516a5c7a3)
 
 # 9/10/19
-@Eman here:
-I was thinking about a few things we could include on the way to work this morning that might be fun. A day/night cycle could be cool to make it feel like it's a persistent world (even though at the moment it isn't). This might not be something we stick with because it could get expensive to even think about making a persistent world, but might be fun to implement. 
+
+:godmode: I was thinking about a few things we could include on the way to work this morning that might be fun. A day/night cycle could be cool to make it feel like it's a persistent world (even though at the moment it isn't). This might not be something we stick with because it could get expensive to even think about making a persistent world, but might be fun to implement. 
 
 # 9/9/19
-## The good
+:godmode:
+**The good**
 - [ ] [Multiplayer up and running!](https://github.com/spacegrubs/primus/issues/6) (amazing)
 - [ ] Shoot something and make it GRROOOWW like grass (fantastic!)
 - [ ] Simple, customizable AI waypoint system & waypoint network.  
 
-## The bad
+**The bad**
 - WTF happened with commits deleting files? I (eman) think it might have something to do with labels. Until this gets figured out though we should probably stay away from labels. :( 
