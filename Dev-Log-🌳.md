@@ -1,6 +1,8 @@
 # 9/16/19
 - :godmode: I opened [this ticket](https://github.com/spacegrubs/primus/issues/17) but essentially just had this idea of creating a time limited playtest build for public users once we reach that stage. Depending on gameplay - we could also limit the number of play sessions for the tester's build. To be clear, what I mean is, once we're ready to bring this game to our friends and have them try it, we should limit how much time it takes for them to play it. See the ticket for a bit more detail on that. 
 
+* :godmode: Showing @taterntots the emojis thangs. 
+
 - :godmode: I want to [make a sphere collider expand from the player's center](https://github.com/spacegrubs/primus/issues/18). When it hits an "enemy" they shrink. Then lead this into an AI behavior script that makes the enemy chase you, until they're shrunk. Then they run away!
 
 - :godmode: Changed `Research Club` project to [`Dailies`](https://github.com/spacegrubs/primus/projects) so that we can actually get around to discussing the topics that come up and are encouraged to make cards from ideas we might have.
