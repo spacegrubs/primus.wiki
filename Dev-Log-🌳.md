@@ -1,3 +1,6 @@
+# 9/22/19
+- :godmode: I've switched over to `Jetbrains Rider` as my IDE since I'm having so many issues with VSCode just not launching from the Unity Editor. I might go back to VSCode, but for now, I actually acquired a license. In actual dev news, though, I looked into getting the Cinemachine camera to look good on the ThirdPersonCharacter dude. Now I need to figure out how to do that to our Player prefab. Also laundry. I have to do laundry.
+
 # 9/21/19
 - :godmode: Haven't done anything here for a while, but what I need to do next is have the *wave* thing shrink object as opposed to just activating their rigidbodies the way it does now. Tonight though, I'm just taking it easy and enjoying `The Talos Principle`. cool game.
 
