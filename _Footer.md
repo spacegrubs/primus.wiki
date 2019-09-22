@@ -3,4 +3,4 @@
 
 ### Credits
 :godmode: = @emanisgrand
-👻 = @serelium
+:ghost: = @serelium
