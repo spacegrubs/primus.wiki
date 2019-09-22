@@ -1,3 +1,6 @@
+# 9/21/19
+- :godmode: Haven't done anything here for a while, but what I need to do next is have the *wave* thing shrink object as opposed to just activating their rigidbodies the way it does now. Tonight though, I'm just taking it easy and enjoying `The Talos Principle`. cool game.
+
 # 9/16/19
 - :godmode: I opened [this ticket](https://github.com/spacegrubs/primus/issues/17) but essentially just had this idea of creating a time limited playtest build for public users once we reach that stage. Depending on gameplay - we could also limit the number of play sessions for the tester's build. To be clear, what I mean is, once we're ready to bring this game to our friends and have them try it, we should limit how much time it takes for them to play it. See the ticket for a bit more detail on that. 
 
