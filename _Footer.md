@@ -4,4 +4,4 @@
 ### Credits
 * 👺 = @emanisgrand
 * 👻 = @serelium
-* :paw_prints: = @taterntots
+* 🐾 = @taterntots
