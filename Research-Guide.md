@@ -13,10 +13,10 @@ A way for us to share knowledge with the team and present information that we ha
 ## [Project Page](https://github.com/serelium/BonneMaman/projects/10): Columns
 At the moment, the only research topics covered have been inspiration topics, art pipeline guides, and github workflow. However in the future this section will be expanded to cover much more in depth knowledge and guides and the categories will be consolidated to fit this research. In the meantime, here are the categories.
 
-### Art Pipeline :: How To
+### Art Pipeline 
 Covers Blender to Unity workflow tips and best practices. Helpful for getting any artist up to speed on creating video game ready assets for our project
 
-### Eng Workflow :: How To
+### Eng Workflow 
 This covers topics that affect engineers such as GitHub tips and best practices and other helpful coding guides. 
 
 ### Inspiration
