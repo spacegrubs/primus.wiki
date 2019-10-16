@@ -1,3 +1,6 @@
+# 10/16/19
+- 👺Things have stagnated significantly. Not sure where morale is right now. I hope this isn't the end of a very fun project with a lot of potential. I hope we're able to get back into the swing of things. 
+
 # 9/22/19
 - 👺 I've switched over to `Jetbrains Rider` as my IDE since I'm having so many issues with VSCode just not launching from the Unity Editor. I might go back to VSCode, but for now, I actually acquired a license. In actual dev news, though, I looked into getting the Cinemachine camera to look good on the ThirdPersonCharacter dude. Now I need to figure out how to do that to our Player prefab. Also laundry. I have to do laundry.
 
